@@ -2,7 +2,7 @@
 
 Event-driven referral workflow in plain Python, stdlib only. A referral moves through eligibility, scheduling and notification as a saga with compensation, retries, a dead-letter state, a signed HTTP API, a tamper-evident audit log and a work-item queue for steps that have no API.
 
-Synthetic data only. Not connected to Epic, Notable, UiPath or any real EHR, and not a medical device or a HIPAA compliance claim.
+Synthetic data.
 
 Docs and design decisions: https://gerardrecinto.github.io/clinical-workflow-lab/
 
