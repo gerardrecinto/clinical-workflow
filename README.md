@@ -4,7 +4,7 @@ Event-driven referral workflow in plain Python, stdlib only. A referral moves th
 
 Synthetic data.
 
-Docs and design decisions: https://gerardrecinto.github.io/clinical-workflow-lab/
+Docs and design decisions: https://gerardrecinto.github.io/clinical-workflow/
 
 ## Run
 
